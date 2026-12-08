@@ -1,33 +1,29 @@
-### 👋 Hi there, I'm Omar Hussein
+# 👋 Hi there, I'm Omar Hussein
 
 **AI Researcher | AI Automation Specialist**
 
-Passionate about bridging the gap between cutting-edge machine learning research and scalable, real-world automation. Focused on developing intelligent systems that enhance security, efficiency, and decision-making.
+Passionate about bridging the gap between Large Language Model (LLM) research and reliable, production-ready agentic automation. Focused on evaluating model reasoning, enforcing strict output validation, and building autonomous multi-step workflows.
 
 ---
 
-### 🛠 Technical Toolkit
+### 🛠️ Technical Toolkit
 
-* **AI & Machine Learning:** LLMs, Deepfake Detection, Voice Biometrics, Model Evaluation
-* **Automation & Engineering:** Python, API Integration, Low-Latency Pipelines, MLOps
-* **Core Focus:** Building Autonomous Agents & Fraud Prevention Systems
+* **AI Research & Evaluation:** LLM Reasoning Reliability, Prompt Constraint Adherence, Multi-Agent Behavior Benchmarking, Rubric-Based Scoring
+* **Automation & Engineering:** Python, Pydantic (Strict JSON Schema Validation), OpenRouter, n8n, API & Webhook Pipelines, Tool-Calling Agents
+* **Core Focus:** Production LLM Reliability, Structured Outputs, and End-to-End Workflow Automation
 
 ---
 
 ### 🚀 Featured Projects
 
-* **[Project Name 1]:** Briefly describe what this project does and the impact it achieved.
-* **[Project Name 2]:** Explain the problem solved and the technologies utilized.
+* **[LLM Evaluation & Structured Output Validation](https://github.com/Omargayte/omar-husse-n):** End-to-end evaluation methodology for multi-agent LLM reliability paired with a production-ready Python validator enforcing strict JSON schemas via OpenRouter and Pydantic.
+* **[AI Workflow Automation Showcase](https://github.com/Omargayte/Gayte):** Automated multi-step pipelines, webhook integrations, and tool-calling agents built for real-world operational efficiency.
 
 ---
 
-### 📫 Connect With Me
+### 📫 Connect with Me
 
-* **LinkedIn:** [Insert your LinkedIn Profile URL]
-* **Email:** [Insert your Email Address]
-* **Portfolio/Website:** [Insert your Website/Portfolio URL]# Omar-gayte
-  🤖 Autonomous Research & Data Extraction Agent
-Bullet What it does: A Python-based agent that autonomously navigates targeted websites, extracts specific unstructured data, and structures it into a clean JSON format.
+* **LinkedIn:** [Omar Hussein](https://www.linkedin.com/in/omar-hussein-78b778234)
 Bullet Technologies Used: Python, Playwright, OpenAI API, Pydantic.
 Bullet Impact: Reduced manual data collection time by 85% for market research tasks.  
   
